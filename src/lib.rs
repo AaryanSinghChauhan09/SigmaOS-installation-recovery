@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-installation-recovery: installation recovery component model.
 //!
 //! Real implementation: recoverys, events, validation, deterministic storage.
