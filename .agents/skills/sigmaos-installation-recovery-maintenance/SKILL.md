@@ -1,6 +1,6 @@
 ---
 name: sigmaos-installation-recovery-maintenance
-description: Maintain SigmaOS-installation-recovery (system): Installation Recovery
+description: "Maintain SigmaOS-installation-recovery (system): Installation Recovery"
 ---
 
 # SigmaOS-installation-recovery Maintenance & Parity Skill
