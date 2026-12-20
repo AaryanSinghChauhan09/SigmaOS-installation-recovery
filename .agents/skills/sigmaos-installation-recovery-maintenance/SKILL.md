@@ -45,8 +45,12 @@ Use this skill whenever modifying `SigmaOS-installation-recovery` code, tests, m
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- Debian-target recovery: `dpkg --configure -a`, apt sources repair,
+  snapshot/backup restore (restic/borg conventions from `sigmaos-backup`).
+- Recovery entry points must be reachable from both the live image and the
+  installed system; document them in `wiki/`.
+- Diagnostics run `--dry-run`-style by default; mutating repairs require
+  confirmation.
 
 ### 3.3 Build & Test Commands
 
