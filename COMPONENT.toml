@@ -7,7 +7,7 @@ description = "Installation Recovery"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-installation-recovery"]
 depends_on = []
 
 [maturity]
