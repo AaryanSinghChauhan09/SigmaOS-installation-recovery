@@ -3,7 +3,7 @@ name = "SigmaOS-installation-recovery"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Installation Recovery"
+description = "Installation recovery — boot-entry inventory and recovery detection"
 
 [lib]
 name = "installation_recovery"
