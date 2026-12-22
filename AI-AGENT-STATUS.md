@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-installation-recovery
-- **Description:** Installation Recovery
+- **Description:** Installation recovery — boot-entry inventory and recovery detection
 - **Implementation:** Rust — 3 source file(s), ~434 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

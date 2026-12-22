@@ -1,6 +1,6 @@
 # SigmaOS-installation-recovery Component Wiki
 
-Installation Recovery
+Installation recovery — boot-entry inventory and recovery detection
 
 ## Component contract
 

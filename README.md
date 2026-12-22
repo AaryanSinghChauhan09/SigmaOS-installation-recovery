@@ -1,6 +1,6 @@
 # SigmaOS-installation-recovery
 
-- **Description:** Installation Recovery
+- **Description:** Installation recovery — boot-entry inventory and recovery detection
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~424 non-empty LOC
 - **Tests:** `tests/` present

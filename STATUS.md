@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Installation Recovery
+- **Description:** Installation recovery — boot-entry inventory and recovery detection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-installation-recovery` · Version `0.1.0` · Kind `installer` · Category `Installer`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

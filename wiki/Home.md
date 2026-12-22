@@ -1,10 +1,10 @@
 # SigmaOS-installation-recovery
 
-Installation Recovery
+Installation recovery — boot-entry inventory and recovery detection
 
 ## Overview
 
-`SigmaOS-installation-recovery` — Installation Recovery. It follows the fleet-wide
+`SigmaOS-installation-recovery` — Installation recovery — boot-entry inventory and recovery detection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
