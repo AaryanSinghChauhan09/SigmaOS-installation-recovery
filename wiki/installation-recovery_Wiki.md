@@ -4,7 +4,7 @@ Installation Recovery
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-installation-recovery`
 - **Maturity:** Implemented
 - **Language:** rust
 
