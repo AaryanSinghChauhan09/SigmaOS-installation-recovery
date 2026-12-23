@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-installation-recovery` code, tests, m
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-installation-recovery" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
